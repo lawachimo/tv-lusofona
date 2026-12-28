@@ -71,24 +71,3 @@ https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/232ndRK.png" group-title="05 Música Africana",Afrobeat TV Entertainment
 https://stream.ecable.tv/afrobeats/index.m3u8
-
-#EXTINF:-1 group-title="Test",Cloudflare test DASH
-https://tv-lusofona.lawachimo.workers.dev/zimbo.mpd
-
-#EXTINF:-1 group-title="Test TVM",TVM - A
-https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
-
-#EXTINF:-1 group-title="Test TVM",TVM - B
-https://stream.tvm.co.mz/tvm/playlist.m3u8
-
-#EXTINF:-1 group-title="Test TVM",TVM - C
-https://stream.tvm.co.mz/hls/tvm/index.m3u8
-
-#EXTINF:-1 group-title="Test TVM",TVM Internacional - A
-https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
-
-#EXTINF:-1 group-title="Test TVM",TVM Internacional - B
-https://stream.tvm.co.mz/tvmi/playlist.m3u8
-
-#EXTINF:-1 group-title="Test TVM",TVM Internacional - C
-https://stream.tvm.co.mz/hls/tvmi/index.m3u8
