@@ -1,24 +1,12 @@
 #EXTM3U
 
-#EXTINF:-1 tvg-logo="https://tvzimbo.ao/wp-content/uploads/tvz-logos/logo-escuro-256-v2.png" group-title="01 Angola",TV Zimbo (TS)
-https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.ts.m3u8
-
-#EXTINF:-1 tvg-logo="https://tvzimbo.ao/wp-content/uploads/tvz-logos/logo-escuro-256-v2.png" group-title="01 Angola",TV Zimbo (HLS)
-https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.m3u8
+#EXTINF:-1 tvg-logo="https://tvzimbo.ao/wp-content/uploads/tvz-logos/logo-escuro-256-v2.png" group-title="01 Angola",TV Zimbo
+https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.mpd
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/jWOB0oU.png" group-title="01 Angola",KK TV
 https://w1.manasat.com/ktv-angola/smil:ktv-angola.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="02 Moçambique",TVM
-https://stream.tvm.co.mz/hls/tvm/playlist.m3u8
-
-#EXTINF:-1 group-title="02 Moçambique",TVM Internacional
-https://stream.tvm.co.mz/hls/tvmi/playlist.m3u8
-
-#EXTINF:-1 group-title="02 Moçambique",MNTV
-https://www.khuwemultimedia.com/hls/mntv/mntv.m3u8
-
-#EXTINF:-1 group-title="02 Moçambique",Televisão Académica
+#EXTINF:-1 tvg-logo="https://i.imgur.com/YmxGoPW.png" group-title="02 Moçambique",Televisão Académica
 https://stream-hls.castr-cdn.com/696393a1681ed8469d37aba8/live_9fb9b070eeea11f088034b4b9dd1fd84/index.m3u8
 
 #EXTINF:-1 group-title="02 Moçambique",TV Maná Moçambique
@@ -27,131 +15,59 @@ https://w2.manasat.com/tvmana-mz/smil:tvmana-mz.smil/playlist.m3u8
 #EXTINF:-1 group-title="02 Moçambique",Reino Infantil
 https://www.khuwemultimedia.com/hls/reinoinfantiltv/reinoinfantiltv.m3u8
 
-#EXTINF:-1 group-title="03 Portugal",RTP África
-https://streaming-live.rtp.pt/liverepeater/smil:rtpafrica.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPAfrica.pt.png" group-title="03 Portugal",RTP África
+https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/manifest.mpd
 
-#EXTINF:-1 group-title="03 Portugal",RTP Mundo
-https://streaming-live.rtp.pt/liverepeater/smil:rtpi.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMundo.pt.png" group-title="03 Portugal",RTP Mundo
+https://streaming-live.rtp.pt/liverepeater/rtpi.smil/manifest.mpd
 
-#EXTINF:-1 group-title="03 Portugal",RTP 1
-https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTP1.pt.png" group-title="03 Portugal",RTP 1
+https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/manifest.mpd
 
-#EXTINF:-1 group-title="03 Portugal",RTP Notícias
-https://streaming-live.rtp.pt/liverepeater/smil:rtpnHD.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPNoticias.pt.png" group-title="03 Portugal",RTP Notícias
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/manifest.mpd
 
-#EXTINF:-1 group-title="03 Portugal",RTP Memória
-https://streaming-live.rtp.pt/liverepeater/rtpmem.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMemoria.pt.png" group-title="03 Portugal",RTP Memória
+https://streaming-live.rtp.pt/liverepeater/rtpmem.smil/manifest.mpd
 
-#EXTINF:-1 group-title="03 Portugal",RTP Madeira
-https://streaming-live.rtp.pt/liverepeater/smil:rtpmadeira.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMadeira.pt.png" group-title="03 Portugal",RTP Madeira
+https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/manifest.mpd
 
-#EXTINF:-1 group-title="03 Portugal",RTP Açores
-https://streaming-live.rtp.pt/liverepeater/smil:rtpacoresHD.smil/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPAcores.pt.png" group-title="03 Portugal",RTP Açores
+https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/manifest.mpd
 
-#EXTINF:-1 group-title="03 Portugal",SIC Notícias
-https://sicnot.live.impresa.pt/sicnot.m3u8
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/SICNoticias.pt.png" group-title="03 Portugal",SIC Notícias
+https://cdnapisec.kaltura.com/p/4526593/sp/4526593/playManifest/entryId/1_j8ztwihx/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8
 
-#EXTINF:-1 group-title="03 Portugal",Euronews Português
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/EuronewsPortuguese.fr.png" group-title="03 Portugal",Euronews Português
 https://cdn-euronews.akamaized.net/live/eds/euronews-pt/25040/index.m3u8
 
-#EXTINF:-1 group-title="03 Portugal",Porto Canal
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/PortoCanal.pt.png" group-title="03 Portugal",Porto Canal
 https://pull-live-156-1.global.ssl.fastly.net/pc5865dc25400thmb-ea6bf03b14fa318f7133/pc1-jhrgyuoqe5865db-68tkgb14fa318f7133f03.smil/playlist.m3u8
 
-#EXTINF:-1 group-title="03 Portugal",ARTV
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/ARTV.pt.png" group-title="03 Portugal",ARTV
 https://playout175.livextend.cloud/livenlin4/_definst_/2liveartvpub2/playlist.m3u8
 
-#EXTINF:-1 group-title="04 Brasil",TV Brasil
+#EXTINF:-1 tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/91/TvBrasil2023.png/960px-TvBrasil2023.png" group-title="04 Brasil",TV Brasil
 https://tvbrasil-stream.ebc.com.br/index.m3u8
 
-#EXTINF:-1 group-title="04 Brasil",TV Cultura
+#EXTINF:-1 tvg-logo="https://i.ibb.co/nm0jXMM/cultura-3x.png" group-title="04 Brasil",TV Cultura
 https://player-tvcultura.stream.uol.com.br/live/tvcultura.m3u8
 
-#EXTINF:-1 group-title="04 Brasil",RedeTV!
-https://hls.brasilstream.com.br/live/redetv/redetv/playlist.m3u8
+#EXTINF:-1 tvg-logo="https://i.ibb.co/F0Tm2WP/2103f4c07b851d64b4c96955765a9a95.png" group-title="04 Brasil",RedeTV! Mais
+https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
 
-#EXTINF:-1 group-title="04 Brasil",Canal Gov
+#EXTINF:-1 tvg-logo="https://i.imgur.com/HZDRG0K.png" group-title="04 Brasil",Record News
+https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
+
+#EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/brazil/canal-gov-br.png" group-title="04 Brasil",Canal Gov
 https://canalgov-stream.ebc.com.br/index.m3u8
 
-#EXTINF:-1 group-title="04 Brasil",Canal Educação
+#EXTINF:-1 tvg-logo="https://i.imgur.com/OOB7nrS.png" group-title="04 Brasil",Canal Educação
 https://canaleducacao-stream.ebc.com.br/index.m3u8
-
-#EXTINF:-1 group-title="04 Brasil",TV Câmara
-https://stream3.camara.gov.br/tv1/manifest.m3u8
-
-#EXTINF:-1 group-title="04 Brasil",TV Senado
-https://videos.senado.leg.br/live/tvsenado.m3u8
-
-#EXTINF:-1 group-title="04 Brasil",TV Justiça
-https://tvjustica-stream.ebc.com.br/index.m3u8
-
-#EXTINF:-1 group-title="04 Brasil",Univesp TV
-https://univesptv-stream.cdn.nextplay.com.br/univesptv/index.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/fBeaJoS.png" group-title="05 Música Africana",Muzangala TV
 https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/232ndRK.png" group-title="05 Música Africana",Afrobeat TV Entertainment
 https://stream.ecable.tv/afrobeats/index.m3u8
-
-#EXTINF:-1 group-title="Test",RTP Africa - Test A
-https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="Test",RTP Africa - Test B
-https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/manifest.mpd
-
-#EXTINF:-1 group-title="Test",TV Zimbo - DASH
-https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.mpd
-
-#EXTINF:-1 group-title="Test",RTP Mundo - DASH
-https://streaming-live.rtp.pt/liverepeater/rtpi.smil/manifest.mpd
-
-#EXTINF:-1 group-title="Test",RTP 1 - DASH
-https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/manifest.mpd
-
-#EXTINF:-1 group-title="Test",RTP Noticias - DASH
-https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/manifest.mpd
-
-#EXTINF:-1 group-title="Test",RTP Memoria - DASH
-https://streaming-live.rtp.pt/liverepeater/rtpmem.smil/manifest.mpd
-
-#EXTINF:-1 group-title="Test",RTP Madeira - DASH
-https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/manifest.mpd
-
-#EXTINF:-1 group-title="Test",RTP Acores - DASH
-https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/manifest.mpd
-
-#EXTINF:-1 group-title="Test 4",TVM - Alternativ A
-http://online.tvm.co.mz:1935/live/smil:Channel1.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="Test 4",TVM - Alternativ B
-http://196.28.226.121:1935/live/smil:Channel1.smil/playlist.m3u8
-
-#EXTINF:-1 group-title="Test 4",SIC Noticias - Alternativ A
-https://cdnapisec.kaltura.com/p/4526593/sp/4526593/playManifest/entryId/1_j8ztwihx/deliveryProfileId/672/protocol/https/format/applehttp/a.m3u8
-
-#EXTINF:-1 group-title="Test 4",SIC Noticias - Alternativ B
-https://d277k9d1h9dro4.cloudfront.net/out/v1/293e7c3464824cbd8818ab8e49dc5fe9/index.m3u8
-
-#EXTINF:-1 group-title="Test 4",TV Camara - DASH
-https://stream3.camara.gov.br/tv1/manifest.mpd
-
-#EXTINF:-1 group-title="Test 4",TV Camara - Alternativ
-https://stream3.camara.leg.br/tv1/manifest.m3u8
-
-#EXTINF:-1 group-title="Test 4",TV Senado - Alternativ
-https://stream3.camara.gov.br/tvsenado/manifest.m3u8
-
-#EXTINF:-1 group-title="Test 4",RedeTV Mais
-https://cdn.live.br1.jmvstream.com/webtv/AVJ-15235/playlist/playlist.m3u8
-
-#EXTINF:-1 group-title="Test 4",Record News
-https://rnw-rn.otteravision.com/rnw/rn/rnw_rn.m3u8
-
-#EXTINF:-1 group-title="Test 4",Rede Brasil
-https://video09.logicahost.com.br/redebrasiloficial/redebrasiloficial/playlist.m3u8
-
-#EXTINF:-1 group-title="Test 4",ISTV
-https://video08.logicahost.com.br/istvnacional/srt.stream/istvnacional.m3u8
-
-#EXTINF:-1 group-title="Test 4",Canal Futura
-https://futura-hls-video.cdn.nextplay.com.br/futura/index.m3u8
