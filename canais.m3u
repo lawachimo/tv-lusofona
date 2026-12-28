@@ -98,3 +98,24 @@ https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
 
 #EXTINF:-1 group-title="Test",RTP Africa - Test B
 https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/manifest.mpd
+
+#EXTINF:-1 group-title="Test",TV Zimbo - DASH
+https://sgn-cdn-video.vods2africa.com/Tv-Zimbo/index.mpd
+
+#EXTINF:-1 group-title="Test",RTP Mundo - DASH
+https://streaming-live.rtp.pt/liverepeater/rtpi.smil/manifest.mpd
+
+#EXTINF:-1 group-title="Test",RTP 1 - DASH
+https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/manifest.mpd
+
+#EXTINF:-1 group-title="Test",RTP Noticias - DASH
+https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/manifest.mpd
+
+#EXTINF:-1 group-title="Test",RTP Memoria - DASH
+https://streaming-live.rtp.pt/liverepeater/rtpmem.smil/manifest.mpd
+
+#EXTINF:-1 group-title="Test",RTP Madeira - DASH
+https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/manifest.mpd
+
+#EXTINF:-1 group-title="Test",RTP Acores - DASH
+https://streaming-live.rtp.pt/liverepeater/rtpacoresHD.smil/manifest.mpd
