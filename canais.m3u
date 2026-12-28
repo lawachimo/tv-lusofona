@@ -92,3 +92,9 @@ https://5cf4a2c2512a2.streamlock.net/tvmuzangala/tvmuzangala/playlist.m3u8
 
 #EXTINF:-1 tvg-logo="https://i.imgur.com/232ndRK.png" group-title="05 Música Africana",Afrobeat TV Entertainment
 https://stream.ecable.tv/afrobeats/index.m3u8
+
+#EXTINF:-1 group-title="Test",RTP Africa - Test A
+https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/playlist.m3u8
+
+#EXTINF:-1 group-title="Test",RTP Africa - Test B
+https://streaming-live.rtp.pt/liverepeater/rtpafrica.smil/manifest.mpd
