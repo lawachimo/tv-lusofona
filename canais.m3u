@@ -28,7 +28,7 @@ https://streaming-live.rtp.pt/liverepeater/smil:rtp1HD.smil/manifest.mpd
 https://streaming-live.rtp.pt/livetvhlsDVR/rtpnHDdvr.smil/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMemoria.pt.png" group-title="03 Portugal",RTP Memória
-https://streaming-live.rtp.pt/liverepeater/rtpmem.smil/manifest.mpd
+https://streaming-live.rtp.pt/liverepeater/smil:rtpmem.smil/manifest.mpd
 
 #EXTINF:-1 tvg-logo="https://raw.githubusercontent.com/LITUATUI/M3UPT/main/logos/RTPMadeira.pt.png" group-title="03 Portugal",RTP Madeira
 https://streaming-live.rtp.pt/liverepeater/rtpmadeira.smil/manifest.mpd
